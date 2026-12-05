@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ – BlindInOut Voice Caller</title>
+<style>
+  :root { --bg:#fff; --fg:#111; --muted:#444; --link:#0b57d0; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#111; --fg:#f2f2f2; --muted:#bbb; --link:#8ab4f8; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:18px/1.6 system-ui, sans-serif; }
+  main { max-width:44rem; margin:0 auto; padding:1rem 16px 3rem; }
+  h1 { font-size:1.6rem; } h2 { font-size:1.25rem; margin-top:2rem; }
+  a { color:var(--link); } .muted { color:var(--muted); }
+  .langlink { font-weight:600; }
+  hr { margin:3rem 0; border:0; border-top:1px solid var(--muted); }
+</style>
+</head>
+<body>
+<main>
+
+<section lang="en" dir="ltr">
+<h1 id="en">FAQ – BlindInOut Voice Caller</h1>
+<p class="langlink">This FAQ is also available in Hebrew: <a href="#he" lang="he" hreflang="he">עברית</a></p>
+<p class="muted">Developer: David Harel. Contact: blindinoutvoicecaller@gmail.com. See also the <a href="https://davidharel123.github.io/caller_app_legal/privacy-policy.html">Privacy Policy</a> and the <a href="https://davidharel123.github.io/caller_app_legal/terms-of-use.html">Terms of Use</a>.</p>
+
+<h2>How do I use it?</h2>
+<p>Place and answer phone calls with your voice, without touching the screen.</p>
+<ul>
+<li><strong>Calling:</strong> long-press <strong>Volume Up</strong>. This works automatically after you grant the permissions, and you can turn it off anytime with the "Voice shortcut on" button on the main screen. The app asks "Who would you like to talk to?". Wait for the beep and say a name. The app reads back the best match. Say "yes" to place the call. Anything else cancels it.</li>
+<li><strong>Dialing a number:</strong> say "phone number" followed by the digits. The app reads the digits back before dialing. See "How do I call a number instead of a contact?" below.</li>
+<li><strong>Cancelling:</strong> long-press Volume Up again at any stage before you confirm.</li>
+<li><strong>Incoming calls (optional):</strong> turn on "Announce incoming calls". The app tells you who is calling, mutes the ring and listens. Say "yes" to answer, "no" to decline, or "speaker" to answer on speaker.</li>
+<li><strong>Tips:</strong> always wait for the beep before you speak (a name, "yes", "no"). You can change the speech rate of the app in Settings. If names are not recognized, see "The app keeps saying try again" below.</li>
+</ul>
+
+<h2>Nothing happens when I hold Volume Up</h2>
+<ul>
+<li>Hold <strong>Volume Up</strong> (not Volume Down) for about half a second. A beep means it started.</li>
+<li>The phone must be <strong>unlocked</strong>.</li>
+<li>In the app, "Voice shortcut on" must be on, and the accessibility service must be on.</li>
+<li>Microphone, placing calls and contacts must be allowed. The Setup screen at the top of the app shows what is missing.</li>
+<li>After the 7-day free trial, without an upgrade, the shortcut stops by design and the key works normally again.</li>
+</ul>
+
+<h2>The app keeps saying "try again" when I say a name</h2>
+<ul>
+<li>For accurate voice recognition, make sure the language selected on the app's main screen matches the language your contacts are saved in.</li>
+<li>If, after switching to the language most of your contacts use, a specific name is still mismatched, you can train a custom voice key: tap "Add a contact", then "Pick from the phonebook", "Verify in the phonebook" and "Add a voice key (say the name)", say the name once, and tap "Save". The app learns how your phone writes that name, which improves matching.</li>
+<li>Check that "Which contacts can be matched" is set to "All saved contacts" (the default). "Favorites only" ignores everyone else.</li>
+<li>Speak right after the beep, in one clear phrase.</li>
+<li>The app always asks "Start a call with [name]?" and calls only after you clearly say yes.</li>
+</ul>
+
+<h2>How do I call a number instead of a contact?</h2>
+<p>After the beep say the number phrase and then the digits, in groups with short pauses: in English "phone number", in Hebrew "טלפון מספר", in Arabic "رقم الهاتف", in Russian "номер телефона". The number needs 3 to 15 digits. The app reads it back and calls only after you say yes.</p>
+
+<h2>Incoming calls are not answered or declined by voice</h2>
+<ul>
+<li>Turn on "Announce incoming calls" in the app. It is off until you do.</li>
+<li>The accessibility service must be on and the microphone allowed.</li>
+<li>Say one short command, in the app's language: answer or yes; decline, no or hang up; speaker (this answers and puts the call on speaker). A phrase of more than 3 words is ignored and the app keeps listening. Mixing an answer word and a decline word is not understood.</li>
+<li>The app presses your phone app's own buttons. If your phone app is not recognized, please write to us with your phone model.</li>
+</ul>
+
+<h2>The accessibility service turns itself off</h2>
+<p>Some phones stop background services to save battery. In your phone's settings set the app's battery use to "No restrictions" or "Unrestricted". Xiaomi phones also have an Autostart switch, and Samsung phones a "Never sleeping apps" list. The app's Setup screens show the steps for your phone. Then turn the accessibility service on again.</p>
+
+<h2>Hebrew is not understood</h2>
+<p>Set the app language to Hebrew. You can also turn on "Offline Hebrew recognition", which downloads a model of about 72 MB once. It needs a 64-bit phone with about 3 GB of RAM, and then recognition stays on your phone.</p>
+
+<h2>Does the app record me or use the internet?</h2>
+<p>The app itself never saves or uploads your voice. By default your phone's speech service (usually Google's) may send what you say online to turn it into text. With offline Hebrew, recognition stays on the phone. The app uses the internet to download the optional Hebrew model, to check the free trial (a one-way hash of the device identifier and the trial start date) and for Google Play purchases. There are no ads and no tracking. Details are in the <a href="https://davidharel123.github.io/caller_app_legal/privacy-policy.html">Privacy Policy</a>.</p>
+
+<h2>Free trial, purchase and refunds</h2>
+<ul>
+<li>The free trial is 7 days. Then there is a one-time purchase, with no subscription. The price shown on the Upgrade button is the exact price from Google Play.</li>
+<li>When the trial ends without a purchase, the app tells you once by voice and then stays out of the way. The phone works as it did before.</li>
+<li>If you reinstall or change phones, use "Restore purchase" with the same Google account that paid.</li>
+<li>Purchases and refunds are handled by Google Play, not by us.</li>
+</ul>
+
+<h2>How do I delete my data?</h2>
+<p>Data stored on the phone is deleted when you uninstall the app. The only data on our server is the one-way trial record. To have it removed, email us from the app (Settings, "Contact us"), which includes your support code. Without the code we cannot find the record.</p>
+
+<h2>Can I use it in an emergency or while driving?</h2>
+<p>No. Do not use the app to call emergency services: it may fail to start or mishear you. Use your phone's normal dialer or emergency function. If you use the app while driving, use a legal phone mount and follow your local phone-use laws.</p>
+
+<h2>How do I contact you?</h2>
+<p>In the app open Settings and tap "Contact us". The mail already includes your support code, app version, Android version and phone model, which helps us help you. Or write to blindinoutvoicecaller@gmail.com.</p>
+</section>
+
+<hr>
+
+<section lang="he" dir="rtl">
+<h1 id="he">שאלות נפוצות – BlindInOut Voice Caller</h1>
+<p class="langlink">שאלות ותשובות זמינות גם באנגלית: <a href="#en" lang="en" hreflang="en">English</a></p>
+<p class="muted">מפתח: David Harel. יצירת קשר: blindinoutvoicecaller@gmail.com. ראו גם את <a href="https://davidharel123.github.io/caller_app_legal/privacy-policy.html">מדיניות הפרטיות</a> ואת <a href="https://davidharel123.github.io/caller_app_legal/terms-of-use.html">תנאי השימוש</a>.</p>
+
+<h2>איך משתמשים באפליקציה?</h2>
+<p>מוציאים שיחות ועונים להן באמצעות הקול, בלי לגעת במסך.</p>
+<ul>
+<li><strong>חיוג:</strong> לחיצה ארוכה על <strong>הגברת הווליום</strong>. זה פועל אוטומטית אחרי מתן ההרשאות, ואפשר לכבות בכל עת עם הכפתור "הקיצור הקולי פעיל" במסך הראשי. האפליקציה שואלת "עם מי תרצו לדבר?". חכו לצפצוף ואמרו שם. האפליקציה מקריאה בחזרה את ההתאמה הטובה ביותר. אמרו "כן" כדי לחייג. כל תשובה אחרת מבטלת.</li>
+<li><strong>חיוג למספר:</strong> אמרו "טלפון מספר" ואחריו את הספרות. האפליקציה מקריאה את הספרות בחזרה לפני החיוג. ראו "איך מתקשרים למספר ולא לאיש קשר?" למטה.</li>
+<li><strong>ביטול:</strong> לחיצה ארוכה נוספת על הגברת הווליום, בכל שלב לפני האישור.</li>
+<li><strong>שיחות נכנסות (אופציונלי):</strong> הפעילו "הכרזה על שיחות נכנסות". האפליקציה אומרת מי מתקשר, משתיקה את הצלצול ומקשיבה. אמרו "כן" לענות, "לא" לדחות, או "רמקול" לענות ברמקול.</li>
+<li><strong>טיפים:</strong> תמיד חכו לצפצוף לפני שמדברים (שם, "כן", "לא"). אפשר לשנות את מהירות הדיבור של האפליקציה בהגדרות. אם שמות לא מזוהים, ראו "האפליקציה אומרת שוב ושוב נסו שוב" למטה.</li>
+</ul>
+
+<h2>לחיצה ארוכה על הגברת הווליום לא עושה כלום</h2>
+<ul>
+<li>לחצו והחזיקו את מקש <strong>הגברת הווליום</strong> (לא ההנמכה) כחצי שנייה. צפצוף אומר שהתהליך התחיל.</li>
+<li>הטלפון חייב להיות <strong>פתוח</strong> (לא נעול).</li>
+<li>באפליקציה "הקיצור הקולי פעיל" חייב להיות מופעל, וגם שירות הנגישות.</li>
+<li>המיקרופון, ביצוע שיחות ואנשי הקשר חייבים להיות מאושרים. מסך ההגדרה בראש האפליקציה מראה מה חסר.</li>
+<li>אחרי 7 ימי הניסיון, ללא שדרוג, הקיצור מפסיק לפעול בכוונה והמקש חוזר לפעול כרגיל.</li>
+</ul>
+
+<h2>האפליקציה אומרת שוב ושוב "נסו שוב" כשאני אומר שם</h2>
+<ul>
+<li>לזיהוי קולי מדויק, ודאו שהשפה שנבחרה במסך הראשי של האפליקציה תואמת לשפה שבה שמורים אנשי הקשר שלכם.</li>
+<li>אם לאחר החלפת שפת האפליקציה לשפה שתואמת את רוב אנשי הקשר שלכם, איש קשר מסוים עדיין לא מזוהה, אפשר להגדיר מפתח קולי מותאם: לחצו "הוספת איש קשר", ואז "בחירה מספר הטלפונים", "אימות בספר הטלפונים" ו"הוספת מפתח קולי (אמירת השם)", אמרו את השם פעם אחת ולחצו "שמירה". האפליקציה לומדת איך הטלפון שלכם כותב את השם, וההתאמה תשתפר.</li>
+<li>בדקו ש"אילו אנשי קשר אפשר לזהות" מוגדר ל"כל אנשי הקשר השמורים" (ברירת המחדל). "מועדפים בלבד" מתעלם משאר אנשי הקשר.</li>
+<li>דברו מיד אחרי הצפצוף, במשפט אחד וברור.</li>
+<li>האפליקציה תמיד שואלת "האם לפתוח שיחה עם [שם]?" ומתקשרת רק אחרי שאמרתם "כן" בבירור.</li>
+</ul>
+
+<h2>איך מתקשרים למספר ולא לאיש קשר?</h2>
+<p>אחרי הצפצוף אמרו את הביטוי ואחריו את הספרות, בקבוצות עם הפסקות קצרות: בעברית "טלפון מספר", באנגלית "phone number", בערבית "رقم الهاتف", ברוסית "номер телефона". המספר צריך להכיל 3 עד 15 ספרות. האפליקציה מקריאה אותו חזרה ומתקשרת רק אחרי שאמרתם "כן".</p>
+
+<h2>שיחות נכנסות לא נענות או נדחות בקול</h2>
+<ul>
+<li>הפעילו באפליקציה את "הכרזה על שיחות נכנסות". היא כבויה עד שתפעילו אותה.</li>
+<li>שירות הנגישות חייב להיות מופעל והמיקרופון מאושר.</li>
+<li>אמרו פקודה קצרה אחת, בשפת האפליקציה. בעברית: לענות או כן; לדחות, לא או לנתק; רמקול (עונה ומפעיל רמקול). כאשר מזוהה ביטוי של יותר מ-3 מילים, האפליקציה מתעלמת ממנו וממשיכה להקשיב. שילוב של מילת מענה ומילת דחייה לא מזוהה.</li>
+<li>האפליקציה לוחצת על הכפתורים של אפליקציית הטלפון שלכם. אם היא לא מזוהה, כתבו לנו עם דגם הטלפון.</li>
+</ul>
+
+<h2>שירות הנגישות נכבה מעצמו</h2>
+<p>בחלק מהטלפונים המערכת עוצרת שירותי רקע כדי לחסוך בסוללה. בהגדרות הטלפון הגדירו את צריכת הסוללה של האפליקציה ל"ללא הגבלות". בשיאומי יש גם מתג "הפעלה אוטומטית", ובסמסונג רשימת "אפליקציות שלא נרדמות". מסכי ההגדרה באפליקציה מראים את השלבים לטלפון שלכם. אחר כך הפעילו שוב את שירות הנגישות.</p>
+
+<h2>העברית לא מזוהה</h2>
+<p>הגדירו את שפת האפליקציה לעברית. אפשר גם להפעיל "זיהוי עברית ללא אינטרנט", שמוריד פעם אחת מודל של כ-72 MB. נדרש טלפון 64 ביט עם כ-3 GB זיכרון, ואז הזיהוי נשאר בטלפון.</p>
+
+<h2>האם האפליקציה מקליטה אותי או משתמשת באינטרנט?</h2>
+<p>האפליקציה עצמה אינה שומרת או מעלה את הקול שלכם. כברירת מחדל שירות הדיבור של הטלפון (בדרך כלל של Google) עשוי לשלוח את מה שאמרתם דרך האינטרנט כדי להפוך אותו לטקסט. עם זיהוי עברית ללא אינטרנט הזיהוי נשאר בטלפון. האפליקציה משתמשת באינטרנט להורדת מודל העברית האופציונלי, לבדיקת תקופת הניסיון (גיבוב חד-כיווני של מזהה המכשיר ותאריך תחילת הניסיון) ולרכישות ב-Google Play. אין פרסומות ואין מעקב. הפרטים ב<a href="https://davidharel123.github.io/caller_app_legal/privacy-policy.html">מדיניות הפרטיות</a>.</p>
+
+<h2>תקופת ניסיון, רכישה והחזרים</h2>
+<ul>
+<li>תקופת הניסיון היא 7 ימים. אחריה רכישה חד-פעמית, ללא מנוי. המחיר שמוצג על כפתור השדרוג הוא המחיר המדויק מ-Google Play.</li>
+<li>כשתקופת הניסיון מסתיימת ללא רכישה, האפליקציה מודיעה פעם אחת בקול ואז מפסיקה להתערב. הטלפון פועל כמו קודם.</li>
+<li>אחרי התקנה מחדש או החלפת טלפון, השתמשו ב"שחזור רכישה" עם אותו חשבון Google ששילם.</li>
+<li>רכישות והחזרים מטופלים על ידי Google Play, לא על ידינו.</li>
+</ul>
+
+<h2>איך מוחקים את המידע שלי?</h2>
+<p>מידע שנשמר בטלפון נמחק בהסרת האפליקציה. המידע היחיד בשרת שלנו הוא רשומת הניסיון החד-כיוונית. כדי למחוק אותה, שלחו לנו מייל מהאפליקציה (הגדרות, "יצירת קשר"), שכולל את קוד התמיכה שלכם. בלי הקוד לא נוכל למצוא את הרשומה.</p>
+
+<h2>אפשר להשתמש בה בחירום או בזמן נהיגה?</h2>
+<p>לא. אין להשתמש באפליקציה כדי להתקשר לשירותי חירום: היא עלולה לא להתחיל או לטעות בזיהוי. השתמשו בחייגן הרגיל של הטלפון או בפונקציית החירום שלו. אם אתם משתמשים באפליקציה בנהיגה, השתמשו בעמדת טלפון חוקית ופעלו לפי חוקי התעבורה והשימוש בטלפון במקום שבו אתם נמצאים.</p>
+
+<h2>איך יוצרים קשר?</h2>
+<p>באפליקציה פתחו את ההגדרות ולחצו על "יצירת קשר". המייל כבר כולל את קוד התמיכה, גרסת האפליקציה, גרסת אנדרואיד ודגם הטלפון, וזה עוזר לנו לעזור לכם. אפשר גם לכתוב ל-blindinoutvoicecaller@gmail.com.</p>
+</section>
+
+</main>
+</body>
+</html>
